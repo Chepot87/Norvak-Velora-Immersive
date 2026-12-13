@@ -1,7 +1,5 @@
-# VELORA — 3D experimental edition V0.2
-
+﻿# VELORA - V0.3 / Increment 1
 **[Open VELORA - Live Demo](https://chepot87.github.io/Norvak-Velora-Immersive/)**
-
-Original fictional coastal architecture concept by Norvak. Five chapters, continuous scroll-driven Three.js camera, real-time procedural towers, landscaping and pool, three interactive conceptual floor plans. Mobile composition and reduced-motion camera cuts. WebGL fallback to the original illustration.
-Build: npm ci, then npm run build. The committed bundle works on static GitHub Pages without a CDN. Test: npm test (Windows Edge/Chrome); set VELORA_QA_URL to test a deployed URL.
-This is a stylized architectural model, not photorealistic imagery, a property listing or a production-ready client site.
+Original fictional coastal architecture concept by Norvak. Continuous scroll-driven Three.js camera and two procedural towers (15 and 11 floors). V0.3 increment 1 adds generated limestone texture, reflected environment lighting, balcony trim, floor picking/highlighting, day/sunset lighting, a six-unit fictional catalog with tower/floor/bedroom filtering, linked SVG plans, browser-local favorites and up to three-unit comparison.
+Build: npm ci, then npm run build. Test: npm test (Windows Edge/Chrome); VELORA_QA_URL overrides the local file URL.
+No external asset downloads, backend, real property listings or personal-data collection. Rendering remains stylized, not photorealistic. Cinematic interior/amenity images, detailed zoomable plans, tour demo, brochure and EN/ES are pending. See QA.md for scope.
