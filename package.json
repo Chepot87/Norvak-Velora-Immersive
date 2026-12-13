@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "node browser-qa.cjs",
-    "build": "esbuild scene.js --bundle --minify --format=iife --outfile=scene.bundle.js"
+    "build": "esbuild scene.js --bundle --minify --format=iife --outfile=scene.bundle.js",
+    "build:deploy": "npm run build && node prepare-deploy.cjs"
   },
   "repository": {
     "type": "git",

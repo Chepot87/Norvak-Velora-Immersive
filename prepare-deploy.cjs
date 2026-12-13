@@ -1,0 +1,12 @@
+﻿const fs = require('node:fs');
+const path = require('node:path');
+const cp = require('node:child_process');
+const root = __dirname;
+const out = path.join(root, 'dist');
+const assets = ['index.html','style.css','ui.js','scene.bundle.js','fallback.svg','blueprint.html','blueprint.css','blueprint.js','blueprint-data.js'];
+for (const name of assets) if (!fs.existsSync(path.join(root,name))) throw new Error('Missing deploy asset: '+name);
+fs.mkdirSync(out,{recursive:true});
+for (const name of assets) fs.copyFileSync(path.join(root,name),path.join(out,name));
+const extra = fs.readdirSync(out).filter(name=>!assets.includes(name));
+if (extra.length) throw new Error('Unexpected dist files: '+extra.join(', '));
+console.log('Static deploy output: '+assets.length+' files, '+assets.reduce((n,name)=>n+fs.statSync(path.join(out,name)).size,0)+' bytes');
