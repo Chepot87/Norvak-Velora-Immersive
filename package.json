@@ -1,0 +1,28 @@
+{
+  "name": "norvak-velora-immersive",
+  "version": "0.2.0",
+  "description": "VELORA original 3D architectural experiment by Norvak",
+  "main": "index.js",
+  "scripts": {
+    "test": "node browser-qa.cjs",
+    "build": "esbuild scene.js --bundle --minify --format=iife --outfile=scene.bundle.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chepot87/Norvak-Velora-Immersive.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Chepot87/Norvak-Velora-Immersive/issues"
+  },
+  "homepage": "https://github.com/Chepot87/Norvak-Velora-Immersive#readme",
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2"
+  }
+}

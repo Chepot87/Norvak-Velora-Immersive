@@ -1,4 +1,4 @@
-# VELORA — Norvak immersive experiment
-Approved direction B, 2026-12-13. Fictional Florida coastal residences. Independent local prototype.
-Open index.html directly or use a static server. No runtime dependencies, backend, external assets or tracking. All SVG illustrations are original prototype art, not real estate photography. Three selectable conceptual floor plans, five chapters including hero, persistent residence CTA, mobile layout, reduced motion. Native CSS/JS used for phase 0 rather than GSAP or Three.js to isolate the UX before adding complexity.
-Not production-ready: visual review, real-device testing, Lighthouse and independent QA required. No public deployment or existing site edits.
+﻿# VELORA — 3D experimental edition V0.2
+Original fictional coastal architecture concept by Norvak. Five chapters, continuous scroll-driven Three.js camera, real-time procedural towers, landscaping and pool, three interactive conceptual floor plans. Mobile composition and reduced-motion camera cuts. WebGL fallback to the original illustration.
+Build: npm ci, then npm run build. The committed bundle works on static GitHub Pages without a CDN. Test: npm test (Windows Edge/Chrome); set VELORA_QA_URL to test a deployed URL.
+This is a stylized architectural model, not photorealistic imagery, a property listing or a production-ready client site.

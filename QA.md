@@ -1,7 +1,5 @@
-﻿# Prototype QA — 2026-12-13
-Edge headless, local file, viewport widths 320, 390, 768, 1440.
-At each width: five sections, no document horizontal overflow, both initial CTAs visible, hero CSS arrival animation active, all three plan selections update title and pressed state; room counts 5/7/8.
-Reduced-motion media emulation: animation none; scroll behavior auto.
-Captured runtime exceptions/console errors: 0; network loading failures: 0.
-Not tested: Lighthouse, real mobile hardware, visual review, keyboard/screen-reader audit, deployed site, cross-browser engines, independent Musa audit. No production readiness claim.
-Run: node browser-qa.cjs
+﻿# V0.2 QA — 2026-12-13
+Local Edge headless with software WebGL: 320/390/768/1440px, all PASS.
+20/20 chapter camera positions distinct within each viewport; 12/12 floor plan selections updated; five chapters; initial CTAs visible; no horizontal overflow; reduced-motion scroll behavior auto; 0 console errors, 0 network loading failures.
+Hero screenshots inspected at 390 and 1440px. Rendered actual 3D towers; stylized, not photorealistic.
+Not verified: actual mobile GPU performance, Lighthouse, independent Musa audit, cross-browser, fallback failure emulation, production deployment. No client production readiness claim.
