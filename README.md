@@ -1,0 +1,4 @@
+# VELORA — Norvak immersive experiment
+Approved direction B, 2026-12-13. Fictional Florida coastal residences. Independent local prototype.
+Open index.html directly or use a static server. No runtime dependencies, backend, external assets or tracking. All SVG illustrations are original prototype art, not real estate photography. Three selectable conceptual floor plans, five chapters including hero, persistent residence CTA, mobile layout, reduced motion. Native CSS/JS used for phase 0 rather than GSAP or Three.js to isolate the UX before adding complexity.
+Not production-ready: visual review, real-device testing, Lighthouse and independent QA required. No public deployment or existing site edits.
