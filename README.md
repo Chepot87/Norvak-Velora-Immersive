@@ -1,4 +1,10 @@
 # VELORA - V0.3 / Increment 1
+
+## Project links
+
+- GitHub (public): https://github.com/Chepot87/Norvak-Velora-Immersive
+- Cloudflare (Live demo): https://norvak-velora.pages.dev/
+
 **[Open VELORA - Cloudflare live website](https://norvak-velora.pages.dev/)**
 
 **[Open VELORA - GitHub Pages live demo](https://chepot87.github.io/Norvak-Velora-Immersive/)**
